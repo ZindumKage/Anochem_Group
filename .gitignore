@@ -21,7 +21,6 @@ pnpm-debug.log*
 # Environment files
 backend/.env
 frontend/.env
-.env.local
 .env.development.local
 .env.production.local
 .env.test.local
@@ -39,7 +38,6 @@ Thumbs.db
 # ====================
 # IDE / Editor
 # ====================
-.vscode/
 .idea/
 *.suo
 *.ntvs*
@@ -50,3 +48,5 @@ Thumbs.db
 # Misc
 # ====================
 coverage/
+config.bat
+node_modules
